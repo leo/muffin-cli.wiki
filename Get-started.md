@@ -7,7 +7,7 @@ As the first step, you need to make sure that the latest version of those things
 - [Node.js](https://nodejs.org)
 - [MongoDB](https://www.mongodb.org)
 
-After installing all of the above dependencies, please make sure that your npm permissions are [fixed](https://docs.npmjs.com/getting-started/fixing-npm-permissions).
+After installing the above software, please make sure that your npm permissions are [fixed](https://docs.npmjs.com/getting-started/fixing-npm-permissions).
 
 ## Usage
 
