@@ -32,3 +32,9 @@ As soon as the setup is finished, use the following command to run a server for 
 ```
 muffin serve
 ```
+
+## To be continued...
+
+That was all! 📢🐢
+
+Now we suggest you to learn more about the actual idea behind this project and how you can proceed with building your own site.
